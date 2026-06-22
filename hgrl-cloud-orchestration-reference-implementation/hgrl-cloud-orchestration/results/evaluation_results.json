@@ -1,0 +1,450 @@
+{
+  "manual": [
+    {
+      "avg_latency_ms": 98.92235828317902,
+      "sla_violations": 69,
+      "sla_compliance_pct": 95.20833333333333,
+      "avg_sla_violation_margin_pct": 372.0824357027835,
+      "avg_cost_per_minute": 0.05434722222222221,
+      "total_cost": 78.25999999999999,
+      "avg_resource_utilization_pct": 48.703568340314526,
+      "avg_pods": 5.434722222222222,
+      "makespan_proxy_total_latency": 142.4481959277778
+    },
+    {
+      "avg_latency_ms": 62.90521117394181,
+      "sla_violations": 0,
+      "sla_compliance_pct": 100.0,
+      "avg_sla_violation_margin_pct": 0.0,
+      "avg_cost_per_minute": 0.04653472222222223,
+      "total_cost": 67.01,
+      "avg_resource_utilization_pct": 52.7402778218695,
+      "avg_pods": 4.653472222222222,
+      "makespan_proxy_total_latency": 90.5835040904762
+    },
+    {
+      "avg_latency_ms": 64.79706006338183,
+      "sla_violations": 0,
+      "sla_compliance_pct": 100.0,
+      "avg_sla_violation_margin_pct": 0.0,
+      "avg_cost_per_minute": 0.06924305555555556,
+      "total_cost": 99.71000000000001,
+      "avg_resource_utilization_pct": 53.71784768551922,
+      "avg_pods": 6.924305555555556,
+      "makespan_proxy_total_latency": 93.30776649126985
+    },
+    {
+      "avg_latency_ms": 70.08836238135322,
+      "sla_violations": 0,
+      "sla_compliance_pct": 100.0,
+      "avg_sla_violation_margin_pct": 0.0,
+      "avg_cost_per_minute": 0.06528472222222223,
+      "total_cost": 94.01000000000002,
+      "avg_resource_utilization_pct": 58.707316705079904,
+      "avg_pods": 6.528472222222222,
+      "makespan_proxy_total_latency": 100.92724182914864
+    },
+    {
+      "avg_latency_ms": 68.6677015137486,
+      "sla_violations": 0,
+      "sla_compliance_pct": 100.0,
+      "avg_sla_violation_margin_pct": 0.0,
+      "avg_cost_per_minute": 0.06928472222222223,
+      "total_cost": 99.77000000000001,
+      "avg_resource_utilization_pct": 58.597452356735346,
+      "avg_pods": 6.928472222222222,
+      "makespan_proxy_total_latency": 98.88149017979798
+    },
+    {
+      "avg_latency_ms": 141.3662552269676,
+      "sla_violations": 137,
+      "sla_compliance_pct": 90.48611111111111,
+      "avg_sla_violation_margin_pct": 359.10644031178333,
+      "avg_cost_per_minute": 0.06674305555555557,
+      "total_cost": 96.11000000000001,
+      "avg_resource_utilization_pct": 51.4231359771273,
+      "avg_pods": 6.674305555555556,
+      "makespan_proxy_total_latency": 203.56740752683336
+    },
+    {
+      "avg_latency_ms": 85.3608613878534,
+      "sla_violations": 57,
+      "sla_compliance_pct": 96.04166666666667,
+      "avg_sla_violation_margin_pct": 132.48923196881094,
+      "avg_cost_per_minute": 0.06254166666666666,
+      "total_cost": 90.06,
+      "avg_resource_utilization_pct": 60.317518816137564,
+      "avg_pods": 6.254166666666666,
+      "makespan_proxy_total_latency": 122.9196403985089
+    },
+    {
+      "avg_latency_ms": 78.88644917593595,
+      "sla_violations": 29,
+      "sla_compliance_pct": 97.98611111111111,
+      "avg_sla_violation_margin_pct": 106.28918007662836,
+      "avg_cost_per_minute": 0.05952777777777778,
+      "total_cost": 85.72,
+      "avg_resource_utilization_pct": 62.58637175591898,
+      "avg_pods": 5.9527777777777775,
+      "makespan_proxy_total_latency": 113.59648681334777
+    },
+    {
+      "avg_latency_ms": 72.42127874228396,
+      "sla_violations": 14,
+      "sla_compliance_pct": 99.02777777777779,
+      "avg_sla_violation_margin_pct": 73.41542857142856,
+      "avg_cost_per_minute": 0.061090277777777785,
+      "total_cost": 87.97000000000001,
+      "avg_resource_utilization_pct": 61.49600338220165,
+      "avg_pods": 6.1090277777777775,
+      "makespan_proxy_total_latency": 104.28664138888891
+    },
+    {
+      "avg_latency_ms": 66.9845532830287,
+      "sla_violations": 0,
+      "sla_compliance_pct": 100.0,
+      "avg_sla_violation_margin_pct": 0.0,
+      "avg_cost_per_minute": 0.07009027777777779,
+      "total_cost": 100.93000000000002,
+      "avg_resource_utilization_pct": 57.74732227249346,
+      "avg_pods": 7.009027777777778,
+      "makespan_proxy_total_latency": 96.45775672756135
+    }
+  ],
+  "heuristic": [
+    {
+      "avg_latency_ms": 56.42208453538705,
+      "sla_violations": 0,
+      "sla_compliance_pct": 100.0,
+      "avg_sla_violation_margin_pct": 0.0,
+      "avg_cost_per_minute": 0.055847222222222215,
+      "total_cost": 80.41999999999999,
+      "avg_resource_utilization_pct": 50.519707992416066,
+      "avg_pods": 5.584722222222222,
+      "makespan_proxy_total_latency": 81.24780173095735
+    },
+    {
+      "avg_latency_ms": 57.26985209325397,
+      "sla_violations": 0,
+      "sla_compliance_pct": 100.0,
+      "avg_sla_violation_margin_pct": 0.0,
+      "avg_cost_per_minute": 0.04694444444444444,
+      "total_cost": 67.6,
+      "avg_resource_utilization_pct": 52.62033450727513,
+      "avg_pods": 4.694444444444445,
+      "makespan_proxy_total_latency": 82.46858701428572
+    },
+    {
+      "avg_latency_ms": 58.0003078268221,
+      "sla_violations": 0,
+      "sla_compliance_pct": 100.0,
+      "avg_sla_violation_margin_pct": 0.0,
+      "avg_cost_per_minute": 0.06915277777777777,
+      "total_cost": 99.58,
+      "avg_resource_utilization_pct": 53.977892319126354,
+      "avg_pods": 6.915277777777778,
+      "makespan_proxy_total_latency": 83.52044327062383
+    },
+    {
+      "avg_latency_ms": 58.612358351525025,
+      "sla_violations": 0,
+      "sla_compliance_pct": 100.0,
+      "avg_sla_violation_margin_pct": 0.0,
+      "avg_cost_per_minute": 0.06920833333333333,
+      "total_cost": 99.66,
+      "avg_resource_utilization_pct": 55.806069619899134,
+      "avg_pods": 6.920833333333333,
+      "makespan_proxy_total_latency": 84.40179602619604
+    },
+    {
+      "avg_latency_ms": 59.210356067778676,
+      "sla_violations": 0,
+      "sla_compliance_pct": 100.0,
+      "avg_sla_violation_margin_pct": 0.0,
+      "avg_cost_per_minute": 0.07102083333333332,
+      "total_cost": 102.27,
+      "avg_resource_utilization_pct": 56.527547119290176,
+      "avg_pods": 7.102083333333334,
+      "makespan_proxy_total_latency": 85.2629127376013
+    },
+    {
+      "avg_latency_ms": 58.23953865212043,
+      "sla_violations": 0,
+      "sla_compliance_pct": 100.0,
+      "avg_sla_violation_margin_pct": 0.0,
+      "avg_cost_per_minute": 0.07586805555555558,
+      "total_cost": 109.25000000000003,
+      "avg_resource_utilization_pct": 52.1807402689072,
+      "avg_pods": 7.586805555555555,
+      "makespan_proxy_total_latency": 83.86493565905342
+    },
+    {
+      "avg_latency_ms": 60.12241273068366,
+      "sla_violations": 2,
+      "sla_compliance_pct": 99.86111111111111,
+      "avg_sla_violation_margin_pct": 102.7057142857143,
+      "avg_cost_per_minute": 0.06693055555555558,
+      "total_cost": 96.38000000000002,
+      "avg_resource_utilization_pct": 57.05166140718849,
+      "avg_pods": 6.6930555555555555,
+      "makespan_proxy_total_latency": 86.57627433218448
+    },
+    {
+      "avg_latency_ms": 59.896012895229774,
+      "sla_violations": 1,
+      "sla_compliance_pct": 99.93055555555556,
+      "avg_sla_violation_margin_pct": 104.90444444444445,
+      "avg_cost_per_minute": 0.06609722222222221,
+      "total_cost": 95.17999999999998,
+      "avg_resource_utilization_pct": 57.61460034349653,
+      "avg_pods": 6.6097222222222225,
+      "makespan_proxy_total_latency": 86.25025856913088
+    },
+    {
+      "avg_latency_ms": 59.06112279369165,
+      "sla_violations": 0,
+      "sla_compliance_pct": 100.0,
+      "avg_sla_violation_margin_pct": 0.0,
+      "avg_cost_per_minute": 0.06736111111111111,
+      "total_cost": 97.0,
+      "avg_resource_utilization_pct": 56.86397521117,
+      "avg_pods": 6.736111111111111,
+      "makespan_proxy_total_latency": 85.04801682291597
+    },
+    {
+      "avg_latency_ms": 59.05530736407498,
+      "sla_violations": 0,
+      "sla_compliance_pct": 100.0,
+      "avg_sla_violation_margin_pct": 0.0,
+      "avg_cost_per_minute": 0.07104166666666666,
+      "total_cost": 102.29999999999998,
+      "avg_resource_utilization_pct": 56.350568801388945,
+      "avg_pods": 7.104166666666667,
+      "makespan_proxy_total_latency": 85.03964260426797
+    }
+  ],
+  "rlonly": [
+    {
+      "avg_latency_ms": 50.94844522289953,
+      "sla_violations": 9,
+      "sla_compliance_pct": 99.375,
+      "avg_sla_violation_margin_pct": 12.671438635438632,
+      "avg_cost_per_minute": 0.13211111111111107,
+      "total_cost": 190.23999999999995,
+      "avg_resource_utilization_pct": 25.102734688228434,
+      "avg_pods": 13.21111111111111,
+      "makespan_proxy_total_latency": 73.36576112097532
+    },
+    {
+      "avg_latency_ms": 65.68344327160494,
+      "sla_violations": 2,
+      "sla_compliance_pct": 99.86111111111111,
+      "avg_sla_violation_margin_pct": 5.47999999999999,
+      "avg_cost_per_minute": 0.06324305555555557,
+      "total_cost": 91.07000000000002,
+      "avg_resource_utilization_pct": 44.314505555555556,
+      "avg_pods": 6.324305555555555,
+      "makespan_proxy_total_latency": 94.58415831111112
+    },
+    {
+      "avg_latency_ms": 73.15527768077601,
+      "sla_violations": 2,
+      "sla_compliance_pct": 99.86111111111111,
+      "avg_sla_violation_margin_pct": 7.816666666666677,
+      "avg_cost_per_minute": 0.08942361111111109,
+      "total_cost": 128.76999999999998,
+      "avg_resource_utilization_pct": 49.02785052175191,
+      "avg_pods": 8.942361111111111,
+      "makespan_proxy_total_latency": 105.34359986031745
+    },
+    {
+      "avg_latency_ms": 74.53439491071428,
+      "sla_violations": 2,
+      "sla_compliance_pct": 99.86111111111111,
+      "avg_sla_violation_margin_pct": 14.270222222222245,
+      "avg_cost_per_minute": 0.07713888888888888,
+      "total_cost": 111.07999999999998,
+      "avg_resource_utilization_pct": 50.54668684781011,
+      "avg_pods": 7.713888888888889,
+      "makespan_proxy_total_latency": 107.32952867142858
+    },
+    {
+      "avg_latency_ms": 74.89698341012641,
+      "sla_violations": 4,
+      "sla_compliance_pct": 99.72222222222223,
+      "avg_sla_violation_margin_pct": 6.623388888888905,
+      "avg_cost_per_minute": 0.07269444444444444,
+      "total_cost": 104.67999999999999,
+      "avg_resource_utilization_pct": 53.589107629703115,
+      "avg_pods": 7.269444444444445,
+      "makespan_proxy_total_latency": 107.85165611058203
+    },
+    {
+      "avg_latency_ms": 61.84765069633285,
+      "sla_violations": 24,
+      "sla_compliance_pct": 98.33333333333333,
+      "avg_sla_violation_margin_pct": 17.984535070444714,
+      "avg_cost_per_minute": 0.1604513888888889,
+      "total_cost": 231.05,
+      "avg_resource_utilization_pct": 32.16498197388725,
+      "avg_pods": 16.04513888888889,
+      "makespan_proxy_total_latency": 89.0606170027193
+    },
+    {
+      "avg_latency_ms": 62.423517606554974,
+      "sla_violations": 3,
+      "sla_compliance_pct": 99.79166666666667,
+      "avg_sla_violation_margin_pct": 69.49097001763668,
+      "avg_cost_per_minute": 0.0999236111111111,
+      "total_cost": 143.89,
+      "avg_resource_utilization_pct": 41.93472422839506,
+      "avg_pods": 9.99236111111111,
+      "makespan_proxy_total_latency": 89.88986535343916
+    },
+    {
+      "avg_latency_ms": 70.91139729019696,
+      "sla_violations": 2,
+      "sla_compliance_pct": 99.86111111111111,
+      "avg_sla_violation_margin_pct": 52.74222222222221,
+      "avg_cost_per_minute": 0.08393055555555555,
+      "total_cost": 120.85999999999999,
+      "avg_resource_utilization_pct": 48.08428315329218,
+      "avg_pods": 8.393055555555556,
+      "makespan_proxy_total_latency": 102.11241209788362
+    },
+    {
+      "avg_latency_ms": 71.84197125845093,
+      "sla_violations": 3,
+      "sla_compliance_pct": 99.79166666666667,
+      "avg_sla_violation_margin_pct": 7.864444444444462,
+      "avg_cost_per_minute": 0.07831250000000001,
+      "total_cost": 112.77000000000001,
+      "avg_resource_utilization_pct": 49.95649557062023,
+      "avg_pods": 7.83125,
+      "makespan_proxy_total_latency": 103.45243861216933
+    },
+    {
+      "avg_latency_ms": 74.66771896568197,
+      "sla_violations": 4,
+      "sla_compliance_pct": 99.72222222222223,
+      "avg_sla_violation_margin_pct": 6.623388888888905,
+      "avg_cost_per_minute": 0.07474305555555555,
+      "total_cost": 107.63,
+      "avg_resource_utilization_pct": 52.8248928148883,
+      "avg_pods": 7.4743055555555555,
+      "makespan_proxy_total_latency": 107.52151531058203
+    }
+  ],
+  "hgrl": [
+    {
+      "avg_latency_ms": 87.95309225638047,
+      "sla_violations": 15,
+      "sla_compliance_pct": 98.95833333333334,
+      "avg_sla_violation_margin_pct": 10.725986990786971,
+      "avg_cost_per_minute": 0.038451388888888896,
+      "total_cost": 55.37000000000001,
+      "avg_resource_utilization_pct": 69.01700484052984,
+      "avg_pods": 3.845138888888889,
+      "makespan_proxy_total_latency": 126.65245284918787
+    },
+    {
+      "avg_latency_ms": 88.33574065255733,
+      "sla_violations": 5,
+      "sla_compliance_pct": 99.65277777777779,
+      "avg_sla_violation_margin_pct": 7.668000000000013,
+      "avg_cost_per_minute": 0.033812499999999995,
+      "total_cost": 48.69,
+      "avg_resource_utilization_pct": 69.28500712081129,
+      "avg_pods": 3.38125,
+      "makespan_proxy_total_latency": 127.20346653968255
+    },
+    {
+      "avg_latency_ms": 93.02128237433863,
+      "sla_violations": 5,
+      "sla_compliance_pct": 99.65277777777779,
+      "avg_sla_violation_margin_pct": 10.025333333333313,
+      "avg_cost_per_minute": 0.049618055555555554,
+      "total_cost": 71.45,
+      "avg_resource_utilization_pct": 71.61386649397413,
+      "avg_pods": 4.961805555555555,
+      "makespan_proxy_total_latency": 133.95064661904763
+    },
+    {
+      "avg_latency_ms": 95.14702442644034,
+      "sla_violations": 6,
+      "sla_compliance_pct": 99.58333333333333,
+      "avg_sla_violation_margin_pct": 18.483037037037064,
+      "avg_cost_per_minute": 0.049354166666666664,
+      "total_cost": 71.07,
+      "avg_resource_utilization_pct": 74.09352974353322,
+      "avg_pods": 4.935416666666667,
+      "makespan_proxy_total_latency": 137.01171517407408
+    },
+    {
+      "avg_latency_ms": 97.50202262014993,
+      "sla_violations": 12,
+      "sla_compliance_pct": 99.16666666666667,
+      "avg_sla_violation_margin_pct": 11.745574074074074,
+      "avg_cost_per_minute": 0.050437499999999996,
+      "total_cost": 72.63,
+      "avg_resource_utilization_pct": 75.86934346891535,
+      "avg_pods": 5.04375,
+      "makespan_proxy_total_latency": 140.4029125730159
+    },
+    {
+      "avg_latency_ms": 91.21900516768967,
+      "sla_violations": 20,
+      "sla_compliance_pct": 98.61111111111111,
+      "avg_sla_violation_margin_pct": 20.462475108643215,
+      "avg_cost_per_minute": 0.051840277777777784,
+      "total_cost": 74.65,
+      "avg_resource_utilization_pct": 71.17402903402034,
+      "avg_pods": 5.184027777777778,
+      "makespan_proxy_total_latency": 131.35536744147313
+    },
+    {
+      "avg_latency_ms": 95.43011579034392,
+      "sla_violations": 6,
+      "sla_compliance_pct": 99.58333333333333,
+      "avg_sla_violation_margin_pct": 37.30826278659611,
+      "avg_cost_per_minute": 0.04921527777777778,
+      "total_cost": 70.87,
+      "avg_resource_utilization_pct": 74.21385527814522,
+      "avg_pods": 4.9215277777777775,
+      "makespan_proxy_total_latency": 137.41936673809525
+    },
+    {
+      "avg_latency_ms": 94.11535644841271,
+      "sla_violations": 5,
+      "sla_compliance_pct": 99.65277777777779,
+      "avg_sla_violation_margin_pct": 23.196592592592584,
+      "avg_cost_per_minute": 0.049590277777777775,
+      "total_cost": 71.41,
+      "avg_resource_utilization_pct": 73.84820414462082,
+      "avg_pods": 4.959027777777778,
+      "makespan_proxy_total_latency": 135.5261132857143
+    },
+    {
+      "avg_latency_ms": 93.5769917787331,
+      "sla_violations": 4,
+      "sla_compliance_pct": 99.72222222222223,
+      "avg_sla_violation_margin_pct": 8.633333333333347,
+      "avg_cost_per_minute": 0.049631944444444444,
+      "total_cost": 71.47,
+      "avg_resource_utilization_pct": 73.71851028990301,
+      "avg_pods": 4.9631944444444445,
+      "makespan_proxy_total_latency": 134.75086816137565
+    },
+    {
+      "avg_latency_ms": 96.37642593805116,
+      "sla_violations": 10,
+      "sla_compliance_pct": 99.30555555555556,
+      "avg_sla_violation_margin_pct": 8.17024444444444,
+      "avg_cost_per_minute": 0.05050694444444444,
+      "total_cost": 72.72999999999999,
+      "avg_resource_utilization_pct": 75.47632687940917,
+      "avg_pods": 5.050694444444445,
+      "makespan_proxy_total_latency": 138.78205335079366
+    }
+  ]
+}

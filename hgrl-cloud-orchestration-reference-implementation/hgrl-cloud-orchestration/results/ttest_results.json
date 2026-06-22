@@ -1,0 +1,34 @@
+{
+  "sla_compliance_pct": {
+    "t_stat": -3.1935483870967305,
+    "p_value": 0.010944045320815946
+  },
+  "avg_latency_ms": {
+    "t_stat": 13.596591622906411,
+    "p_value": 2.639474578252953e-07
+  },
+  "sla_violations": {
+    "t_stat": 3.1935483870967736,
+    "p_value": 0.01094404532081518
+  },
+  "avg_sla_violation_margin_pct": {
+    "t_stat": -1.0176692765077189,
+    "p_value": 0.33541069513520777
+  },
+  "avg_cost_per_minute": {
+    "t_stat": -4.775856143897151,
+    "p_value": 0.0010070888299236848
+  },
+  "total_cost": {
+    "t_stat": -4.775856143897152,
+    "p_value": 0.001007088829923684
+  },
+  "avg_resource_utilization_pct": {
+    "t_stat": 11.512124445035273,
+    "p_value": 1.0956841073290041e-06
+  },
+  "makespan_proxy_total_latency": {
+    "t_stat": 13.59659162290641,
+    "p_value": 2.639474578252957e-07
+  }
+}
